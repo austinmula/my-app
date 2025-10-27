@@ -1,0 +1,66 @@
+[
+  {
+    "id": "t1",
+    "type": "Credit",
+    "merchant": "Apple",
+    "amount": -14.06,
+    "description": "Card Number Used",
+    "date": "Yesterday",
+    "pending": true,
+    "pointsPercent": 3,
+    "authorizedUser": "Diana"
+  },
+  {
+    "id": "t2",
+    "type": "Payment",
+    "merchant": "Payment",
+    "amount": 174.0,
+    "description": "From JPMorgan Chase Bank National Association",
+    "date": "Tuesday"
+  },
+  {
+    "id": "t3",
+    "type": "Credit",
+    "merchant": "Apple",
+    "amount": -3.24,
+    "description": "Card Number Used",
+    "date": "Tuesday",
+    "pointsPercent": 3,
+    "authorizedUser": "Diana"
+  },
+  {
+    "id": "t4",
+    "type": "Payment",
+    "merchant": "Payment",
+    "amount": 99.71,
+    "description": "From JPMorgan Chase Bank National Association",
+    "date": "Saturday"
+  },
+  {
+    "id": "t5",
+    "type": "Payment",
+    "merchant": "Payment",
+    "amount": 73.58,
+    "description": "From JPMorgan Chase Bank National Association",
+    "date": "Monday"
+  },
+  {
+    "id": "t6",
+    "type": "Credit",
+    "merchant": "IKEA",
+    "amount": -21.61,
+    "description": "In-store purchase",
+    "date": "10/1/22",
+    "location": "Round Rock, TX",
+    "pointsPercent": 2
+  },
+  {
+    "id": "t7",
+    "type": "Credit",
+    "merchant": "Target",
+    "amount": -73.58,
+    "description": "In-store purchase",
+    "location": "Cedar Park, TX",
+    "pointsPercent": 2
+  }
+]
