@@ -25,7 +25,7 @@ export default function Home() {
   return (
     <div className="min-h-screen w-full flex items-start justify-center bg-zinc-50 py-6 md:py-10">
       {/* Mobile-only wrapper */}
-      <main className="md:hidden w-full max-w-[430px] px-4">
+      <main className="w-full max-w-[430px] px-4">
         <SummaryCards
           balance={17.3}
           available={1482.7}
@@ -41,9 +41,9 @@ export default function Home() {
         </p>
       </main>
       {/* Fallback for larger screens */}
-      <div className="hidden md:flex flex-col items-center mt-24 text-zinc-500">
+      {/* <div className="hidden md:flex flex-col items-center mt-24 text-zinc-500">
         <p className="text-sm">Resize to a mobile viewport (&lt;768px) to view the demo.</p>
-      </div>
+      </div> */}
 
       {/* Transaction detail modal */}
       {selectedTransaction && (
